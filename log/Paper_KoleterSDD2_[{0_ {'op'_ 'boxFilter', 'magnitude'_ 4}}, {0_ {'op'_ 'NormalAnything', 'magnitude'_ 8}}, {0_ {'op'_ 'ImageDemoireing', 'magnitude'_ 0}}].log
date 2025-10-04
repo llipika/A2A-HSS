@@ -1,0 +1,20 @@
+./dataset/Defect/KoleV2_train.txt
+Finish generating real B 0
+Finish generating real B 1
+Finish generating real B 2
+Finish generating real B 3
+Finish generating real B 4
+Finish generating real B 5
+Traceback (most recent call last):
+  File "FindPictureForPaper_KoleV2.py", line 273, in <module>
+    main(args)
+  File "FindPictureForPaper_KoleV2.py", line 149, in main
+    obs = Policy(args, img_stack[i], BestPolicy)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/augement_policy.py", line 66, in Policy
+    img = NormalAnything(img, magnitude_1) #useless magnitude
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/depthanythingfunc.py", line 54, in NormalAnything
+    d=d/np.linalg.norm(d)
+  File "<__array_function__ internals>", line 200, in norm
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/numpy/linalg/linalg.py", line 2512, in norm
+    ret = sqrt(sqnorm)
+KeyboardInterrupt

@@ -1,0 +1,125 @@
+Traceback (most recent call last):
+  File "FindPictureForPaper.py", line 273, in <module>
+    main(args)
+  File "FindPictureForPaper.py", line 268, in main
+    pdb.set_trace()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 92, in trace_dispatch
+    return self.dispatch_return(frame, arg)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 154, in dispatch_return
+    if self.quitting: raise BdbQuit
+bdb.BdbQuit
+./dataset/RGB/nju2000/NJ4K_25%_val.txt
+Finish generating real B 0
+Finish generating real B 1
+Finish generating real B 2
+Finish generating real B 3
+Finish generating real B 4
+Finish generating real B 5
+Finish generating real B 6
+Finish generating real B 7
+Finish generating real B 8
+Finish generating real B 9
+Finish generating real B 10
+Finish generating real B 11
+Finish generating real B 12
+Finish generating real B 13
+Finish generating real B 14
+Finish generating real B 15
+Finish generating real B 16
+Finish generating real B 17
+Finish generating real B 18
+Finish generating real B 19
+Finish generating real B 20
+Finish generating real B 21
+Finish generating real B 22
+Finish generating real B 23
+Finish generating real B 24
+Finish generating real B 25
+Finish generating real B 26
+Finish generating real B 27
+Finish generating real B 28
+Finish generating real B 29
+Finish generating real B 30
+Finish generating real B 31
+Finish generating real B 32
+Finish generating real B 33
+Finish generating real B 34
+Finish generating real B 35
+Finish generating real B 36
+Finish generating real B 37
+Finish generating real B 38
+Finish generating real B 39
+Finish generating real B 40
+Finish generating real B 41
+Finish generating real B 42
+Finish generating real B 43
+Finish generating real B 44
+Finish generating real B 45
+Finish generating real B 46
+Finish generating real B 47
+Finish generating real B 48
+Finish generating real B 49
+Finish generating real B 50
+Finish generating real B 51
+Finish generating real B 52
+Finish generating real B 53
+Finish generating real B 54
+Finish generating real B 55
+Finish generating real B 56
+Finish generating real B 57
+Finish generating real B 58
+Finish generating real B 59
+Finish generating real B 60
+Finish generating real B 61
+Finish generating real B 62
+Finish generating real B 63
+Finish generating real B 64
+Finish generating real B 65
+Finish generating real B 66
+Finish generating real B 67
+Finish generating real B 68
+Finish generating real B 69
+Finish generating real B 70
+Finish generating real B 71
+Finish generating real B 72
+Finish generating real B 73
+Finish generating real B 74
+Finish generating real B 75
+Finish generating real B 76
+Finish generating real B 77
+Finish generating real B 78
+Finish generating real B 79
+Finish generating real B 80
+Finish generating real B 81
+Finish generating real B 82
+Finish generating real B 83
+Finish generating real B 84
+Finish generating real B 85
+Finish generating real B 86
+Finish generating real B 87
+Finish generating real B 88
+Finish generating real B 89
+Finish generating real B 90
+Finish generating real B 91
+Finish generating real B 92
+Finish generating real B 93
+Finish generating real B 94
+Finish generating real B 95
+Finish generating real B 96
+Finish generating real B 97
+Finish generating real B 98
+Finish generating real B 99
+############
+original image performance:  0.639778604163439
+No distill policy performance:  0.6908622866898076
+Residual performance:  0.05108368252636865
+Residual best:  0.9285137988626957 its index 85
+############
+--Return--
+> /opt/ml/code/Prompting-to-Adapt-FSM/FindPictureForPaper.py(268)main()->None
+-> pdb.set_trace()
+(Pdb) (Pdb) (Pdb) (Pdb) [0.0075879693031311035, 0.21439874172210693, -0.005491673946380615, -0.15301132202148438, -0.02324645221233368, 0.058891892433166504, 0.004469156265258789, -0.03921365737915039, 0.014947891235351562, 0.4833078980445862, -0.0017995834350585938, -0.03606468439102173, 0.00303611159324646, -0.4801948219537735, 0.022076070308685303, 0.15492957830429077, -0.033597737550735474, -0.009801119565963745, 0.14737838506698608, 0.18485891819000244, 0.20917721092700958, -0.008271574974060059, -0.10386258363723755, -0.010951697826385498, -0.0016495585441589355, -0.3546876907348633, 0.3227180242538452, -0.015635907649993896, 0.18631631135940552, -0.0024358034133911133, -0.09064078330993652, 0.1039242148399353, 0.04415971040725708, 0.020214080810546875, -0.0005963332951068878, 0.1296589970588684, 0.011195927858352661, 0.17767924070358276, 0.054758816957473755, -0.07303166389465332, -0.04586660861968994, 0.0049762725830078125, -0.005395710468292236, 0.006435811519622803, -0.004833042621612549, -0.05643516778945923, 0.001976311206817627, 0.017071545124053955, 0.0020734667778015137, 0.002224564552307129, 0.006340920925140381, -0.004463493824005127, -0.4339349567890167, 0.0014781951904296875, 4.218658432364464e-05, 0.01950456202030182, 0.5442963391542435, 0.002684295177459717, -0.020028769969940186, -0.015382826328277588, 0.0011442303657531738, -0.25552189350128174, -0.1493668556213379, 0.018034636974334717, -0.03237789869308472, -0.005752205848693848, 0.0032695233821868896, 0.2234240174293518, 0.018468379974365234, 0.0006595849990844727, -0.017635732889175415, 0.23608531057834625, -0.003789544105529785, 0.10457557439804077, -0.01807183027267456, 0.11689978837966919, 0.7459385304246098, -0.009140759706497192, 0.6600169017910957, -0.010902702808380127, 0.16576677560806274, -0.03822141885757446, -0.0021140575408935547, 0.2581433057785034, 0.0030187368392944336, 0.9285137988626957, 0.4635423347353935, -0.02433222532272339, 0.06157875061035156, -0.00046175718307495117, 0.42738595604896545, -0.004486501216888428, 0.05413872003555298, 0.001203298568725586, 0.009635448455810547, -0.025635182857513428, 0.00264662504196167, 0.0007530576549470425, 0.003957867622375488, 0.063113272190094]
+(Pdb) 0.9285137988626957
+(Pdb) *** NameError: name 'my_list' is not defined
+(Pdb) (Pdb) (Pdb) [85, 76, 78, 56, 9, 86, 90, 26, 83, 71, 67, 1, 20, 28, 19, 37, 80, 15, 18, 35, 75, 73, 31, 99, 88, 5, 38, 92, 32, 14, 33, 55, 68, 63, 47, 8, 36, 94, 0, 43, 50, 41, 6, 98, 66, 12, 84, 57, 96, 49, 48, 46, 53, 93, 60, 97, 69, 54, 89, 34, 24, 10, 82, 29, 72, 51, 91, 44, 42, 2, 65, 21, 77, 17, 79, 23, 59, 27, 70, 74, 58, 4, 87, 95, 64, 16, 11, 81, 7, 40, 45, 39, 30, 22, 62, 3, 61, 25, 52, 13]
+(Pdb) 

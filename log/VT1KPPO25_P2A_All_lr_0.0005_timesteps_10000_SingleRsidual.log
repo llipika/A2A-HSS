@@ -1,0 +1,26 @@
+Loading model...
+Traceback (most recent call last):
+  File "train_with_env.py", line 451, in <module>
+    main(args)
+  File "train_with_env.py", line 153, in main
+    check_env(env)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/env_checker.py", line 473, in check_env
+    _check_returned_values(env, observation_space, action_space)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/env_checker.py", line 304, in _check_returned_values
+    data = env.step(action)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/PromptToAdaptAll.py", line 268, in step
+    raise NameError("PleaseSetCorrectModeName")
+NameError: PleaseSetCorrectModeName
+Loading model...
+Traceback (most recent call last):
+  File "train_with_env.py", line 451, in <module>
+    main(args)
+  File "train_with_env.py", line 153, in main
+    check_env(env)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/env_checker.py", line 473, in check_env
+    _check_returned_values(env, observation_space, action_space)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/env_checker.py", line 304, in _check_returned_values
+    data = env.step(action)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/PromptToAdaptAll.py", line 268, in step
+    raise NameError("PleaseSetCorrectModeName")
+NameError: PleaseSetCorrectModeName

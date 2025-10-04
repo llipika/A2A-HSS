@@ -1,0 +1,122 @@
+Traceback (most recent call last):
+  File "FindPictureForPaper_KoleV2.py", line 273, in <module>
+    main(args)
+  File "FindPictureForPaper_KoleV2.py", line 268, in main
+    pdb.set_trace()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 92, in trace_dispatch
+    return self.dispatch_return(frame, arg)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 154, in dispatch_return
+    if self.quitting: raise BdbQuit
+bdb.BdbQuit
+./dataset/Defect/KoleV2_train.txt
+Finish generating real B 0
+Finish generating real B 1
+Finish generating real B 2
+Finish generating real B 3
+Finish generating real B 4
+Finish generating real B 5
+Finish generating real B 6
+Finish generating real B 7
+Finish generating real B 8
+Finish generating real B 9
+Finish generating real B 10
+Finish generating real B 11
+Finish generating real B 12
+Finish generating real B 13
+Finish generating real B 14
+Finish generating real B 15
+Finish generating real B 16
+Finish generating real B 17
+Finish generating real B 18
+Finish generating real B 19
+Finish generating real B 20
+Finish generating real B 21
+Finish generating real B 22
+Finish generating real B 23
+Finish generating real B 24
+Finish generating real B 25
+Finish generating real B 26
+Finish generating real B 27
+Finish generating real B 28
+Finish generating real B 29
+Finish generating real B 30
+Finish generating real B 31
+Finish generating real B 32
+Finish generating real B 33
+Finish generating real B 34
+Finish generating real B 35
+Finish generating real B 36
+Finish generating real B 37
+Finish generating real B 38
+Finish generating real B 39
+Finish generating real B 40
+Finish generating real B 41
+Finish generating real B 42
+Finish generating real B 43
+Finish generating real B 44
+Finish generating real B 45
+Finish generating real B 46
+Finish generating real B 47
+Finish generating real B 48
+Finish generating real B 49
+Finish generating real B 50
+Finish generating real B 51
+Finish generating real B 52
+Finish generating real B 53
+Finish generating real B 54
+Finish generating real B 55
+Finish generating real B 56
+Finish generating real B 57
+Finish generating real B 58
+Finish generating real B 59
+Finish generating real B 60
+Finish generating real B 61
+Finish generating real B 62
+Finish generating real B 63
+Finish generating real B 64
+Finish generating real B 65
+Finish generating real B 66
+Finish generating real B 67
+Finish generating real B 68
+Finish generating real B 69
+Finish generating real B 70
+Finish generating real B 71
+Finish generating real B 72
+Finish generating real B 73
+Finish generating real B 74
+Finish generating real B 75
+Finish generating real B 76
+Finish generating real B 77
+Finish generating real B 78
+Finish generating real B 79
+Finish generating real B 80
+Finish generating real B 81
+Finish generating real B 82
+Finish generating real B 83
+Finish generating real B 84
+Finish generating real B 85
+Finish generating real B 86
+Finish generating real B 87
+Finish generating real B 88
+Finish generating real B 89
+Finish generating real B 90
+Finish generating real B 91
+Finish generating real B 92
+Finish generating real B 93
+Finish generating real B 94
+Finish generating real B 95
+Finish generating real B 96
+Finish generating real B 97
+Finish generating real B 98
+Finish generating real B 99
+############
+original image performance:  0.44590397357242184
+No distill policy performance:  0.5420756328478455
+Residual performance:  0.09617165927542373
+Residual best:  0.6704559475183487 its index 90
+############
+--Return--
+> /opt/ml/code/Prompting-to-Adapt-FSM/FindPictureForPaper_KoleV2.py(268)main()->None
+-> pdb.set_trace()
+(Pdb) (Pdb) (Pdb) (Pdb) (Pdb) (Pdb) (Pdb) [-0.24414515495300293, 0.010261237621307373, 0.033234238624572754, 0.03826552629470825, 0.012360094115138054, 0.026964105665683746, 0.15469491481781006, 0.07296258211135864, 0.09926426410675049, 0.09660613536834717, 0.029833495616912842, 0.07593517191708088, 0.03686797618865967, 0.4852726310491562, -0.05457812547683716, 0.015007197856903076, 0.01705068349838257, -0.08681482076644897, 0.0998692512512207, 0.02271491289138794, 0.0025418996810913086, 0.03359133005142212, 0.04712289571762085, -0.2917045056819916, 0.023931875824928284, -0.022798895835876465, 0.0017671473324298859, -0.3649900108575821, 0.05511355400085449, -0.004522085189819336, 0.10498094651848078, 0.5565055143088102, 0.22543630376458168, 0.2022770643234253, 0.19061711430549622, 0.05678844451904297, 0.22781729698181152, 0.09254318475723267, 0.1033329963684082, 0.16159683465957642, -0.019028961658477783, 0.11180645227432251, 0.0073133111000061035, 0.4866696521639824, 0.020329713821411133, 0.026500403881072998, 0.6220891177654266, 0.04237499088048935, 0.026774287223815918, 0.002535998821258545, 0.12699627876281738, 0.028575360774993896, 0.05386742949485779, 0.047068655490875244, 0.042984068393707275, 0.08421888947486877, 0.054683685302734375, 0.06365174055099487, 0.04655465483665466, 0.17423781752586365, 0.03622809052467346, 0.1334971785545349, -0.07381224632263184, 0.3705238625407219, 0.1540478765964508, -0.22417590022087097, 0.28095078840851784, 0.1444098949432373, 0.5529988259077072, 0.07160335779190063, -0.40404263138771057, 0.09587599337100983, 0.1979244351387024, 0.08758550882339478, -0.015149414539337158, 0.12747609615325928, 0.035162720596417785, 0.0026502609252929688, 0.13652396202087402, 0.00943899154663086, 0.30911017768085003, 0.010261237621307373, -0.013332247734069824, 0.06174361705780029, 0.02967125177383423, 0.08253276348114014, 0.47582850605249405, 0.22195163369178772, 0.08312973380088806, 0.08488625288009644, 0.6704559475183487, 0.1820148527622223, 0.11343282461166382, 0.09339503943920135, 0.19114145636558533, 0.42292599380016327, 0.2360078990459442, 0.10282200574874878, 0.01676863431930542, 0.12892192602157593]
+(Pdb) 

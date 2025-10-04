@@ -1,0 +1,7 @@
+./dataset/NC4K/NC4K_test.txt
+Traceback (most recent call last):
+  File "DistillResultOnTestSet.py", line 358, in <module>
+    main(args)
+  File "DistillResultOnTestSet.py", line 107, in main
+    img_stack = img_stack.astype(np.uint8)
+KeyboardInterrupt

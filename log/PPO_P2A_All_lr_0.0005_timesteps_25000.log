@@ -1,0 +1,7 @@
+Loading model...
+Traceback (most recent call last):
+  File "train_with_envAll.py", line 175, in <module>
+    main(args)
+  File "train_with_envAll.py", line 127, in main
+    env = Prompt2AdaptAll(ori_images_stack = img_stack.astype(np.uint8), 
+TypeError: __init__() missing 1 required positional argument: 'mode'

@@ -1,0 +1,124 @@
+Traceback (most recent call last):
+  File "FindPictureForPaper.py", line 273, in <module>
+    main(args)
+  File "FindPictureForPaper.py", line 268, in main
+    pdb.set_trace()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 92, in trace_dispatch
+    return self.dispatch_return(frame, arg)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 154, in dispatch_return
+    if self.quitting: raise BdbQuit
+bdb.BdbQuit
+./dataset/CAMO/CAMO_test.txt
+Finish generating real B 0
+Finish generating real B 1
+Finish generating real B 2
+Finish generating real B 3
+Finish generating real B 4
+Finish generating real B 5
+Finish generating real B 6
+Finish generating real B 7
+Finish generating real B 8
+Finish generating real B 9
+Finish generating real B 10
+Finish generating real B 11
+Finish generating real B 12
+Finish generating real B 13
+Finish generating real B 14
+Finish generating real B 15
+Finish generating real B 16
+Finish generating real B 17
+Finish generating real B 18
+Finish generating real B 19
+Finish generating real B 20
+Finish generating real B 21
+Finish generating real B 22
+Finish generating real B 23
+Finish generating real B 24
+Finish generating real B 25
+Finish generating real B 26
+Finish generating real B 27
+Finish generating real B 28
+Finish generating real B 29
+Finish generating real B 30
+Finish generating real B 31
+Finish generating real B 32
+Finish generating real B 33
+Finish generating real B 34
+Finish generating real B 35
+Finish generating real B 36
+Finish generating real B 37
+Finish generating real B 38
+Finish generating real B 39
+Finish generating real B 40
+Finish generating real B 41
+Finish generating real B 42
+Finish generating real B 43
+Finish generating real B 44
+Finish generating real B 45
+Finish generating real B 46
+Finish generating real B 47
+Finish generating real B 48
+Finish generating real B 49
+Finish generating real B 50
+Finish generating real B 51
+Finish generating real B 52
+Finish generating real B 53
+Finish generating real B 54
+Finish generating real B 55
+Finish generating real B 56
+Finish generating real B 57
+Finish generating real B 58
+Finish generating real B 59
+Finish generating real B 60
+Finish generating real B 61
+Finish generating real B 62
+Finish generating real B 63
+Finish generating real B 64
+Finish generating real B 65
+Finish generating real B 66
+Finish generating real B 67
+Finish generating real B 68
+Finish generating real B 69
+Finish generating real B 70
+Finish generating real B 71
+Finish generating real B 72
+Finish generating real B 73
+Finish generating real B 74
+Finish generating real B 75
+Finish generating real B 76
+Finish generating real B 77
+Finish generating real B 78
+Finish generating real B 79
+Finish generating real B 80
+Finish generating real B 81
+Finish generating real B 82
+Finish generating real B 83
+Finish generating real B 84
+Finish generating real B 85
+Finish generating real B 86
+Finish generating real B 87
+Finish generating real B 88
+Finish generating real B 89
+Finish generating real B 90
+Finish generating real B 91
+Finish generating real B 92
+Finish generating real B 93
+Finish generating real B 94
+Finish generating real B 95
+Finish generating real B 96
+Finish generating real B 97
+Finish generating real B 98
+Finish generating real B 99
+############
+original image performance:  0.5331939144525677
+No distill policy performance:  0.5230426050696405
+Residual performance:  -0.010151309382927139
+Residual best:  0.22372078895568848 its index 95
+############
+--Return--
+> /opt/ml/code/Prompting-to-Adapt-FSM/FindPictureForPaper.py(268)main()->None
+-> pdb.set_trace()
+(Pdb) *** NameError: name 'mIoU_ResidualAB' is not defined
+(Pdb) args = Namespace(augment_types=['brightness_up', 'brightness_down', 'contrast_up', 'contrast_down', 'saturation_up', 'saturation_down', 'boxFilter', 'gaussianBlur', 'logGray', 'gamma_corrected', 'meanBlur', 'sharpen_lowpass', 'sharpen_gaussian', 'sharpen_lap', 'bilateralFilter', 'medianBlur', 'DepthAnything', 'NormalAnything', 'AlbedoMap', 'RoughnessMap', 'Binarization', 'EdgeDetection', 'RetinexBrightUp', 'ImageDemoireing', 'ImageDeblurring'], baseline_decay=0.95, box_nms_thresh=None, checkpoint='./segment_anything/sam_vit_h_4b8939.pth', controller_grad_clip=0.0, controller_hid_size=100, controller_lr=0.00035, crop_n_layers=None, crop_n_points_downscale_factor=None, crop_nms_thresh=None, crop_overlap_ratio=None, cuda=True, entropy_coeff=1e-05, exp_name='CAMO', gpu=0, img_dir='./dataset/CAMO/Imgs', label_dir='./dataset/CAMO/GT', magnitude_types=range(0, 10), min_mask_region_area=None, mode='train', model_type='vit_h', n_steps=2, op_num_pre_subpolicy=1, points_per_batch=None, points_per_side=None, pred_iou_thresh=None, prob_types=range(0, 11), save_policy_len=20, sb3_batchsize=2, sb3_checkpoint=None, sb3_lr=0.0005, search_epochs=1500, seed=2, softmax_temperature=5.0, stability_score_offset=None, stability_score_thresh=None, subpolicy_num=3, tanh_c=2.5, total_timesteps=1500, train_txt='./dataset/CAMO/CAMO_10.txt', training_sample_selection='Single', val_epoch=50, val_txt='./dataset/CAMO/CAMO_test.txt')
+(Pdb) [0.1286071538925171, -0.18860626220703125, -0.002199113368988037, -0.0068749189376831055, 0.001913905143737793, -0.25153934955596924, 0.19471344351768494, -0.13722801208496094, 0.028716623783111572, -0.0006339550018310547, -0.008230343461036682, 0.03622478246688843, 0.014131814241409302, 0.0001958608627319336, -0.0010766983032226562, 0.0014094710350036621, 0.0017834901809692383, -0.0006501674652099609, 0.00079345703125, -0.0020374655723571777, -0.016734778881072998, -0.0665326714515686, -0.3727080076932907, -0.10600992105901241, 0.006804347038269043, -0.0066315531730651855, 0.0004392918199300766, 0.04885032773017883, -0.0038424134254455566, 0.00746387243270874, 0.06312429904937744, -0.001117318868637085, -0.04498353600502014, 0.003725588321685791, 0.0019046962261199951, -0.045392706990242004, -0.00027185678482055664, 0.0024865567684173584, 0.0011166930198669434, 0.0052720606327056885, 0.03849703073501587, -0.0026366859674453735, -0.0013104081153869629, -0.0647379606962204, 0.06918728351593018, -0.030229151248931885, -0.010082036256790161, -0.0023135244846343994, 0.006647849455475807, 0.001967519521713257, 5.641952157020569e-05, -0.06358212232589722, 0.0014354139566421509, 0.0023913197219371796, -0.0010941699147224426, -0.033042711205780506, -0.0036848783493041992, -0.09133312106132507, 0.0016026496887207031, -0.007087826728820801, 0.22013220191001892, 0.05258297920227051, -0.005267828702926636, -0.0065672993659973145, 0.01610696315765381, -0.014787495136260986, -0.00020659342408180237, 0.002536565065383911, -0.019202053546905518, -0.11685025691986084, -0.005706727504730225, 0.0012447237968444824, -0.001171112060546875, 0.0019773244857788086, -0.15056174993515015, 0.21529743820428848, 0.002467617392539978, -0.016528308391571045, 0.003865152597427368, 0.003015875816345215, 0.007775843143463135, 0.0058959126472473145, 0.04673188924789429, -0.009242825210094452, -0.11631421744823456, 0.0894852876663208, -0.003903910517692566, -0.00204312801361084, 0.00017051026225090027, 0.001189887523651123, -0.008150815963745117, -0.038059353828430176, -0.6268239135679323, 0.004288017749786377, -0.0024230796843767166, 0.22372078895568848, 0.0011987388134002686, -0.012354612350463867, 0.1552707552909851, -0.010947704315185547]
+(Pdb) 

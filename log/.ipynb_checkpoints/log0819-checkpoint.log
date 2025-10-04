@@ -1,0 +1,106 @@
+Traceback (most recent call last):
+  File "train_with_env.py", line 154, in <module>
+    main(args)
+  File "train_with_env.py", line 130, in main
+    model.learn(total_timesteps=75000)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/ppo/ppo.py", line 315, in learn
+    return super().learn(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 300, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 195, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(clipped_actions)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 206, in step
+    return self.step_wait()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/vec_env/vec_transpose.py", line 97, in step_wait
+    observations, rewards, dones, infos = self.venv.step_wait()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 58, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/PromptToAdapt.py", line 86, in step
+    pred_mask, _, _ = self._predictor.predict(
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/predictor.py", line 154, in predict
+    masks, iou_predictions, low_res_masks = self.predict_torch(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/predictor.py", line 241, in predict_torch
+    masks = masks > self.model.mask_threshold
+KeyboardInterrupt
+Loading model...
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Wrapping the env in a VecTransposeImage.
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 1        |
+|    ep_rew_mean     | 0.628    |
+| time/              |          |
+|    fps             | 2        |
+|    iterations      | 1        |
+|    time_elapsed    | 242      |
+|    total_timesteps | 512      |
+---------------------------------
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 1          |
+|    ep_rew_mean          | 0.64       |
+| time/                   |            |
+|    fps                  | 2          |
+|    iterations           | 2          |
+|    time_elapsed         | 507        |
+|    total_timesteps      | 1024       |
+| train/                  |            |
+|    approx_kl            | 0.22264847 |
+|    clip_fraction        | 0.664      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -15        |
+|    explained_variance   | -0.0971    |
+|    learning_rate        | 0.001      |
+|    loss                 | -0.101     |
+|    n_updates            | 10         |
+|    policy_gradient_loss | -0.0993    |
+|    value_loss           | 4.15e+03   |
+----------------------------------------
+----------------------------------------
+| rollout/                |            |
+|    ep_len_mean          | 1          |
+|    ep_rew_mean          | 0.612      |
+| time/                   |            |
+|    fps                  | 1          |
+|    iterations           | 3          |
+|    time_elapsed         | 773        |
+|    total_timesteps      | 1536       |
+| train/                  |            |
+|    approx_kl            | 0.15170377 |
+|    clip_fraction        | 0.641      |
+|    clip_range           | 0.2        |
+|    entropy_loss         | -15        |
+|    explained_variance   | 0.495      |
+|    learning_rate        | 0.001      |
+|    loss                 | -0.0916    |
+|    n_updates            | 20         |
+|    policy_gradient_loss | -0.0889    |
+|    value_loss           | 0.0394     |
+----------------------------------------
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 1         |
+|    ep_rew_mean          | 0.68      |
+| time/                   |           |
+|    fps                  | 1         |
+|    iterations           | 4         |
+|    time_elapsed         | 1037      |
+|    total_timesteps      | 2048      |
+| train/                  |           |
+|    approx_kl            | 0.1825183 |
+|    clip_fraction        | 0.618     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | -14.9     |
+|    explained_variance   | 0.612     |
+|    learning_rate        | 0.001     |
+|    loss                 | -0.0674   |
+|    n_updates            | 30        |
+|    policy_gradient_loss | -0.0775   |
+|    value_loss           | 0.0283    |
+---------------------------------------

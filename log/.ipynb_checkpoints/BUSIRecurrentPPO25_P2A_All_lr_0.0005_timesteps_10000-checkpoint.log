@@ -1,0 +1,186 @@
+Loading model...
+Traceback (most recent call last):
+  File "train_with_envAll_contrib_BUSI.py", line 273, in <module>
+    main(args)
+  File "train_with_envAll_contrib_BUSI.py", line 117, in main
+    img = torch.from_numpy(img)
+TypeError: expected np.ndarray (got NoneType)
+Traceback (most recent call last):
+  File "train_with_envAll_contrib_BUSI.py", line 275, in <module>
+    main(args)
+  File "train_with_envAll_contrib_BUSI.py", line 112, in main
+    label_path = os.path.join(label_dir, img_name + "_mask.png")
+  File "train_with_envAll_contrib_BUSI.py", line 112, in main
+    label_path = os.path.join(label_dir, img_name + "_mask.png")
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 88, in trace_dispatch
+    return self.dispatch_line(frame)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 113, in dispatch_line
+    if self.quitting: raise BdbQuit
+bdb.BdbQuit
+Loading model...
+> /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(110)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) *** NameError: name 'img_name' is not defined
+(Pdb) ['/malignant/malignant (162).png', '/malignant/malignant (150).png', '/malignant/malignant (15).png', '/malignant/malignant (21).png', '/malignant/malignant (197).png', '/benign/benign (19).png', '/benign/benign (349).png', '/benign/benign (343).png', '/benign/benign (332).png', '/benign/benign (306).png', '', '']
+(Pdb) ['/malignant/malignant (162)', 'png']
+(Pdb) '/malignant/malignant (162)'
+(Pdb) *** NameError: name 'img_name' is not defined
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(111)main()
+-> img_path = os.path.join(img_dir, img_name + ".png")
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(112)main()
+-> label_path = os.path.join(label_dir, img_name + "_mask.png")
+(Pdb) '/malignant/malignant (162).png'
+(Pdb) './dataset/Medical/Dataset_BUSI_with_GT'
+(Pdb) Loading model...
+Traceback (most recent call last):
+  File "train_with_envAll_contrib_BUSI.py", line 273, in <module>
+    main(args)
+  File "train_with_envAll_contrib_BUSI.py", line 117, in main
+    img = torch.from_numpy(img)
+TypeError: expected np.ndarray (got NoneType)
+Traceback (most recent call last):
+  File "train_with_envAll_contrib_BUSI.py", line 274, in <module>
+    main(args)
+  File "train_with_envAll_contrib_BUSI.py", line 108, in main
+    pdb.set_trace()
+TypeError: expected np.ndarray (got NoneType)
+Loading model...
+> /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(110)main()
+-> img_path = os.path.join(img_dir, img_name + ".png")
+(Pdb) 'malignant/malignant (162)'
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(111)main()
+-> label_path = os.path.join(label_dir, img_name + "_mask.png")
+(Pdb) './dataset/Medical/Dataset_BUSI_with_GT/malignant/malignant (162).png'
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(117)main()
+-> img = cv2.imread(img_path)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(118)main()
+-> img = torch.from_numpy(img)
+(Pdb) array([[[204, 204, 204],
+        [202, 202, 202],
+        [ 43,  43,  43],
+        ...,
+        [221, 221, 221],
+        [219, 219, 219],
+        [217, 217, 217]],
+
+       [[203, 203, 203],
+        [204, 204, 204],
+        [ 46,  46,  46],
+        ...,
+        [213, 213, 213],
+        [211, 211, 211],
+        [208, 208, 208]],
+
+       [[200, 200, 200],
+        [201, 201, 201],
+        [ 36,  36,  36],
+        ...,
+        [211, 211, 211],
+        [210, 210, 210],
+        [209, 209, 209]],
+
+       ...,
+
+       [[ 56,  56,  56],
+        [ 57,  57,  57],
+        [ 59,  59,  59],
+        ...,
+        [ 41,  41,  41],
+        [ 41,  41,  41],
+        [ 42,  42,  42]],
+
+       [[ 57,  57,  57],
+        [ 58,  58,  58],
+        [ 59,  59,  59],
+        ...,
+        [ 42,  42,  42],
+        [ 42,  42,  42],
+        [ 41,  41,  41]],
+
+       [[ 59,  59,  59],
+        [ 59,  59,  59],
+        [ 59,  59,  59],
+        ...,
+        [ 41,  41,  41],
+        [ 39,  39,  39],
+        [ 38,  38,  38]]], dtype=uint8)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(119)main()
+-> img = img.permute(2,0,1)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(120)main()
+-> img_resize = transform(img)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(121)main()
+-> img_stack[i] = img_resize.numpy().transpose(1,2,0)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(122)main()
+-> img_stack = img_stack.astype(np.uint8)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(124)main()
+-> gt_mask = cv2.imread(label_path, cv2.IMREAD_GRAYSCALE)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(125)main()
+-> gt_mask = torch.from_numpy(gt_mask)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(126)main()
+-> gt_mask_resize = transform(gt_mask.unsqueeze(0))
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(127)main()
+-> gt_mask_stack[i] = gt_mask_resize.squeeze().numpy()
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(128)main()
+-> gt_mask_stack = gt_mask_stack.astype(np.uint8)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(106)main()
+-> for i in range(len(imgs_list)):
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(108)main()
+-> pdb.set_trace()
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(110)main()
+-> img_path = os.path.join(img_dir, img_name + ".png")
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(111)main()
+-> label_path = os.path.join(label_dir, img_name + "_mask.png")
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(117)main()
+-> img = cv2.imread(img_path)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(118)main()
+-> img = torch.from_numpy(img)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(119)main()
+-> img = img.permute(2,0,1)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(120)main()
+-> img_resize = transform(img)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(121)main()
+-> img_stack[i] = img_resize.numpy().transpose(1,2,0)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(122)main()
+-> img_stack = img_stack.astype(np.uint8)
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(124)main()
+-> gt_mask = cv2.imread(label_path, cv2.IMREAD_GRAYSCALE)
+(Pdb) *** NameError: name 'nc' is not defined
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(108)main()
+-> pdb.set_trace()
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(108)main()
+-> pdb.set_trace()
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(108)main()
+-> pdb.set_trace()
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(108)main()
+-> pdb.set_trace()
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) > /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(108)main()
+-> pdb.set_trace()
+(Pdb) Traceback (most recent call last):
+  File "train_with_envAll_contrib_BUSI.py", line 274, in <module>
+  File "train_with_envAll_contrib_BUSI.py", line 109, in main
+    img_path = os.path.join(img_dir, img_name + ".png")
+  File "train_with_envAll_contrib_BUSI.py", line 109, in main
+    img_path = os.path.join(img_dir, img_name + ".png")
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 88, in trace_dispatch
+    return self.dispatch_line(frame)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 113, in dispatch_line
+    if self.quitting: raise BdbQuit
+bdb.BdbQuit
+Loading model...
+> /opt/ml/code/Prompting-to-Adapt-FSM/train_with_envAll_contrib_BUSI.py(109)main()
+-> img_name = imgs_list[i].split(".")[0]
+(Pdb) ['malignant/malignant (162).png', 'malignant/malignant (150).png', 'malignant/malignant (15).png', 'malignant/malignant (21).png', 'malignant/malignant (197).png', 'benign/benign (19).png', 'benign/benign (349).png', 'benign/benign (343).png', 'benign/benign (332).png', 'benign/benign (306).png', '', '']
+(Pdb) 12
+(Pdb) 

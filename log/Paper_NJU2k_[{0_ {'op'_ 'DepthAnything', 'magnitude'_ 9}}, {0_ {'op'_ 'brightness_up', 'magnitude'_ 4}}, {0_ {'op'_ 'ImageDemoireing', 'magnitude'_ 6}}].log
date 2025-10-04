@@ -1,0 +1,137 @@
+./dataset/RGB/nju2000/NJ4K_25%_val.txt
+Traceback (most recent call last):
+  File "FindPictureForPaper.py", line 264, in <module>
+    main(args)
+  File "FindPictureForPaper.py", line 112, in main
+    gt_mask = torch.from_numpy(gt_mask)
+TypeError: expected np.ndarray (got NoneType)
+./dataset/RGB/nju2000/NJ4K_25%_val.txt
+Traceback (most recent call last):
+  File "FindPictureForPaper.py", line 264, in <module>
+    main(args)
+  File "FindPictureForPaper.py", line 103, in main
+    img = torch.from_numpy(img)
+TypeError: expected np.ndarray (got NoneType)
+Traceback (most recent call last):
+  File "FindPictureForPaper.py", line 273, in <module>
+    main(args)
+  File "FindPictureForPaper.py", line 268, in main
+    pdb.set_trace()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 92, in trace_dispatch
+    return self.dispatch_return(frame, arg)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/bdb.py", line 154, in dispatch_return
+    if self.quitting: raise BdbQuit
+bdb.BdbQuit
+./dataset/RGB/nju2000/NJ4K_25%_val.txt
+Finish generating real B 0
+Finish generating real B 1
+Finish generating real B 2
+Finish generating real B 3
+Finish generating real B 4
+Finish generating real B 5
+Finish generating real B 6
+Finish generating real B 7
+Finish generating real B 8
+Finish generating real B 9
+Finish generating real B 10
+Finish generating real B 11
+Finish generating real B 12
+Finish generating real B 13
+Finish generating real B 14
+Finish generating real B 15
+Finish generating real B 16
+Finish generating real B 17
+Finish generating real B 18
+Finish generating real B 19
+Finish generating real B 20
+Finish generating real B 21
+Finish generating real B 22
+Finish generating real B 23
+Finish generating real B 24
+Finish generating real B 25
+Finish generating real B 26
+Finish generating real B 27
+Finish generating real B 28
+Finish generating real B 29
+Finish generating real B 30
+Finish generating real B 31
+Finish generating real B 32
+Finish generating real B 33
+Finish generating real B 34
+Finish generating real B 35
+Finish generating real B 36
+Finish generating real B 37
+Finish generating real B 38
+Finish generating real B 39
+Finish generating real B 40
+Finish generating real B 41
+Finish generating real B 42
+Finish generating real B 43
+Finish generating real B 44
+Finish generating real B 45
+Finish generating real B 46
+Finish generating real B 47
+Finish generating real B 48
+Finish generating real B 49
+Finish generating real B 50
+Finish generating real B 51
+Finish generating real B 52
+Finish generating real B 53
+Finish generating real B 54
+Finish generating real B 55
+Finish generating real B 56
+Finish generating real B 57
+Finish generating real B 58
+Finish generating real B 59
+Finish generating real B 60
+Finish generating real B 61
+Finish generating real B 62
+Finish generating real B 63
+Finish generating real B 64
+Finish generating real B 65
+Finish generating real B 66
+Finish generating real B 67
+Finish generating real B 68
+Finish generating real B 69
+Finish generating real B 70
+Finish generating real B 71
+Finish generating real B 72
+Finish generating real B 73
+Finish generating real B 74
+Finish generating real B 75
+Finish generating real B 76
+Finish generating real B 77
+Finish generating real B 78
+Finish generating real B 79
+Finish generating real B 80
+Finish generating real B 81
+Finish generating real B 82
+Finish generating real B 83
+Finish generating real B 84
+Finish generating real B 85
+Finish generating real B 86
+Finish generating real B 87
+Finish generating real B 88
+Finish generating real B 89
+Finish generating real B 90
+Finish generating real B 91
+Finish generating real B 92
+Finish generating real B 93
+Finish generating real B 94
+Finish generating real B 95
+Finish generating real B 96
+Finish generating real B 97
+Finish generating real B 98
+Finish generating real B 99
+############
+original image performance:  0.4249761965032667
+No distill policy performance:  0.8063642320036888
+Residual performance:  0.3813880355004221
+Residual best:  0.9721424514427781 its index 49
+############
+--Return--
+> /opt/ml/code/Prompting-to-Adapt-FSM/FindPictureForPaper.py(268)main()->None
+-> pdb.set_trace()
+(Pdb) [0.16322815418243408, 0.6501748263835907, 0.9664550395682454, -0.14943307638168335, -0.4011186957359314, 0.39587658643722534, 0.8931088298559189, 0.09995520114898682, 0.15468888729810715, 0.0007990002632141113, 0.4267691969871521, 0.9352082088589668, 0.6355841755867004, 0.7085550278425217, 0.43265873193740845, 0.0044820308685302734, 0.8415071573108435, 0.23582330346107483, 0.6170095503330231, -6.556510925292969e-05, 0.5317728817462921, -0.014020264148712158, -0.2326580286026001, 0.44109684228897095, 0.9549195002764463, 0.8752713911235332, 0.8894888591021299, 0.5217641592025757, 0.47538435459136963, 0.0819459855556488, -0.027167558670043945, -0.00136643648147583, -0.24112814664840698, 0.2836220860481262, 0.8419028203934431, 0.41438841819763184, 0.003938525915145874, 0.15553349256515503, -0.004793107509613037, 0.9183408282697201, 0.28873565793037415, 0.9020530651323497, 0.7596388459205627, 0.4656159281730652, 0.5138355493545532, 0.4580813944339752, 0.667356014251709, 0.7112168222665787, 0.5465147793292999, 0.9721424514427781, 0.34363938868045807, -0.2209644317626953, -0.000868380069732666, 0.15411052107810974, 0.43868064135313034, 0.5286259055137634, 0.39710578322410583, 0.08443260192871094, 0.9182114265859127, 0.5045334100723267, 0.4843272566795349, 0.2954104393720627, 0.8381493482738733, 0.40022003650665283, -0.013012290000915527, 0.6715463399887085, 0.7734169811010361, 0.020456433296203613, 0.7561342567205429, 0.022451400756835938, 0.013116985559463501, 0.6682741269469261, -0.11694473028182983, 0.004881381988525391, 0.6009741127490997, 0.029139161109924316, -0.12917399406433105, 0.6026592701673508, 0.8948208130896091, 0.4627518057823181, 0.7662905305624008, 0.5541885793209076, -0.31677642464637756, 0.697242075111717, 0.8189561814069748, 0.9297065734863281, 0.17706376314163208, 0.09493809938430786, 0.260264053940773, 0.9058878272771835, -0.22411024570465088, 0.018079161643981934, -0.192854106426239, 0.47938233613967896, -0.056190431118011475, 0.6768656969070435, 0.07267902791500092, -0.00028383731842041016, 0.5708967447280884, 0.714778259396553]
+(Pdb) 0.9020530651323497
+(Pdb) 

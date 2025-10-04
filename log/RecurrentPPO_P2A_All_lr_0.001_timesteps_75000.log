@@ -1,0 +1,74 @@
+Loading model...
+Traceback (most recent call last):
+  File "train_with_envAll_contrib.py", line 180, in <module>
+    main(args)
+  File "train_with_envAll_contrib.py", line 146, in main
+    model = RecurrentPPO("CnnPolicy", env, verbose=1, n_steps = args.n_steps, learning_rate = args.sb3_lr)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/sb3_contrib/ppo_recurrent/ppo_recurrent.py", line 101, in __init__
+    super().__init__(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 85, in __init__
+    super().__init__(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/base_class.py", line 123, in __init__
+    self.policy_class = self._get_policy_from_name(policy)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/base_class.py", line 338, in _get_policy_from_name
+    raise ValueError(f"Policy {policy_name} unknown")
+ValueError: Policy CnnPolicy unknown
+Loading model...
+Using cuda device
+Wrapping the env with a `Monitor` wrapper
+Wrapping the env in a DummyVecEnv.
+Wrapping the env in a VecTransposeImage.
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 1        |
+|    ep_rew_mean     | 0.631    |
+| time/              |          |
+|    fps             | 0        |
+|    iterations      | 1        |
+|    time_elapsed    | 5082     |
+|    total_timesteps | 512      |
+---------------------------------
+Traceback (most recent call last):
+  File "train_with_envAll_contrib.py", line 180, in <module>
+    main(args)
+  File "train_with_envAll_contrib.py", line 148, in main
+    model.learn(total_timesteps=args.total_timesteps)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/sb3_contrib/ppo_recurrent/ppo_recurrent.py", line 454, in learn
+    return super().learn(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/on_policy_algorithm.py", line 300, in learn
+    continue_training = self.collect_rollouts(self.env, callback, self.rollout_buffer, n_rollout_steps=self.n_steps)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/sb3_contrib/ppo_recurrent/ppo_recurrent.py", line 252, in collect_rollouts
+    new_obs, rewards, dones, infos = env.step(clipped_actions)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/vec_env/base_vec_env.py", line 206, in step
+    return self.step_wait()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/vec_env/vec_transpose.py", line 97, in step_wait
+    observations, rewards, dones, infos = self.venv.step_wait()
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/vec_env/dummy_vec_env.py", line 58, in step_wait
+    obs, self.buf_rews[env_idx], terminated, truncated, self.buf_infos[env_idx] = self.envs[env_idx].step(
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/stable_baselines3/common/monitor.py", line 94, in step
+    observation, reward, terminated, truncated, info = self.env.step(action)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/PromptToAdaptAll.py", line 91, in step
+    self._predictor.set_image(self._adapted_image)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/predictor.py", line 60, in set_image
+    self.set_torch_image(input_image_torch, image.shape[:2])
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 115, in decorate_context
+    return func(*args, **kwargs)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/predictor.py", line 89, in set_torch_image
+    self.features = self.model.image_encoder(input_image)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/modeling/image_encoder.py", line 112, in forward
+    x = blk(x)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/modeling/image_encoder.py", line 174, in forward
+    x = self.attn(x)
+  File "/opt/ml/code/miniconda3/envs/PromptToAdapt/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/modeling/image_encoder.py", line 234, in forward
+    attn = add_decomposed_rel_pos(attn, q, self.rel_pos_h, self.rel_pos_w, (H, W), (H, W))
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/modeling/image_encoder.py", line 349, in add_decomposed_rel_pos
+    Rh = get_rel_pos(q_h, k_h, rel_pos_h)
+  File "/opt/ml/code/Prompting-to-Adapt-FSM/segment_anything/modeling/image_encoder.py", line 322, in get_rel_pos
+    return rel_pos_resized[relative_coords.long()]
+KeyboardInterrupt

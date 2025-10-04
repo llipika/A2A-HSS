@@ -1,0 +1,1514 @@
+DataPair_0
+DataPair_1
+DataPair_2
+DataPair_3
+DataPair_4
+DataPair_5
+DataPair_6
+DataPair_7
+DataPair_8
+DataPair_9
+DataPair_10
+DataPair_11
+DataPair_12
+DataPair_13
+DataPair_14
+DataPair_15
+DataPair_16
+DataPair_17
+DataPair_18
+DataPair_19
+DataPair_20
+DataPair_21
+DataPair_22
+DataPair_23
+DataPair_24
+DataPair_25
+DataPair_26
+DataPair_27
+DataPair_28
+DataPair_29
+DataPair_30
+DataPair_31
+DataPair_32
+DataPair_33
+DataPair_34
+DataPair_35
+DataPair_36
+DataPair_37
+DataPair_38
+DataPair_39
+DataPair_40
+DataPair_41
+DataPair_42
+DataPair_43
+DataPair_44
+DataPair_45
+DataPair_46
+DataPair_47
+DataPair_48
+DataPair_49
+DataPair_50
+DataPair_51
+DataPair_52
+DataPair_53
+DataPair_54
+DataPair_55
+DataPair_56
+DataPair_57
+DataPair_58
+DataPair_59
+DataPair_60
+DataPair_61
+DataPair_62
+DataPair_63
+DataPair_64
+DataPair_65
+DataPair_66
+DataPair_67
+DataPair_68
+DataPair_69
+DataPair_70
+DataPair_71
+DataPair_72
+DataPair_73
+DataPair_74
+DataPair_75
+DataPair_76
+DataPair_77
+DataPair_78
+DataPair_79
+DataPair_80
+DataPair_81
+DataPair_82
+DataPair_83
+DataPair_84
+DataPair_85
+DataPair_86
+DataPair_87
+DataPair_88
+DataPair_89
+DataPair_90
+DataPair_91
+DataPair_92
+DataPair_93
+DataPair_94
+DataPair_95
+DataPair_96
+DataPair_97
+DataPair_98
+DataPair_99
+DataPair_100
+DataPair_101
+DataPair_102
+DataPair_103
+DataPair_104
+DataPair_105
+DataPair_106
+DataPair_107
+DataPair_108
+DataPair_109
+DataPair_110
+DataPair_111
+DataPair_112
+DataPair_113
+DataPair_114
+DataPair_115
+DataPair_116
+DataPair_117
+DataPair_118
+DataPair_119
+DataPair_120
+DataPair_121
+DataPair_122
+DataPair_123
+DataPair_124
+DataPair_125
+DataPair_126
+DataPair_127
+DataPair_128
+DataPair_129
+DataPair_130
+DataPair_131
+DataPair_132
+DataPair_133
+DataPair_134
+DataPair_135
+DataPair_136
+DataPair_137
+DataPair_138
+DataPair_139
+DataPair_140
+DataPair_141
+DataPair_142
+DataPair_143
+DataPair_144
+DataPair_145
+DataPair_146
+DataPair_147
+DataPair_148
+DataPair_149
+DataPair_150
+DataPair_151
+DataPair_152
+DataPair_153
+DataPair_154
+DataPair_155
+DataPair_156
+DataPair_157
+DataPair_158
+DataPair_159
+DataPair_160
+DataPair_161
+DataPair_162
+DataPair_163
+DataPair_164
+DataPair_165
+DataPair_166
+DataPair_167
+DataPair_168
+DataPair_169
+DataPair_170
+DataPair_171
+DataPair_172
+DataPair_173
+DataPair_174
+DataPair_175
+DataPair_176
+DataPair_177
+DataPair_178
+DataPair_179
+DataPair_180
+DataPair_181
+DataPair_182
+DataPair_183
+DataPair_184
+DataPair_185
+DataPair_186
+DataPair_187
+DataPair_188
+DataPair_189
+DataPair_190
+DataPair_191
+DataPair_192
+DataPair_193
+DataPair_194
+DataPair_195
+DataPair_196
+DataPair_197
+DataPair_198
+DataPair_199
+DataPair_200
+DataPair_201
+DataPair_202
+DataPair_203
+DataPair_204
+DataPair_205
+DataPair_206
+DataPair_207
+DataPair_208
+DataPair_209
+DataPair_210
+DataPair_211
+DataPair_212
+DataPair_213
+DataPair_214
+DataPair_215
+DataPair_216
+DataPair_217
+DataPair_218
+DataPair_219
+DataPair_220
+DataPair_221
+DataPair_222
+DataPair_223
+DataPair_224
+DataPair_225
+DataPair_226
+DataPair_227
+DataPair_228
+DataPair_229
+DataPair_230
+DataPair_231
+DataPair_232
+DataPair_233
+DataPair_234
+DataPair_235
+DataPair_236
+DataPair_237
+DataPair_238
+DataPair_239
+DataPair_240
+DataPair_241
+DataPair_242
+DataPair_243
+DataPair_244
+DataPair_245
+DataPair_246
+DataPair_247
+DataPair_248
+DataPair_249
+initialize network with normal
+initialize network with normal
+---------- Networks initialized -------------
+[Network G] Total number of parameters : 54.414 M
+[Network D] Total number of parameters : 2.769 M
+-----------------------------------------------
+Finish Pix2Pix training epoch 0
+Finish Pix2Pix training epoch 1
+Finish Pix2Pix training epoch 2
+Finish Pix2Pix training epoch 3
+Finish Pix2Pix training epoch 4
+Finish Pix2Pix training epoch 5
+Finish Pix2Pix training epoch 6
+Finish Pix2Pix training epoch 7
+Finish Pix2Pix training epoch 8
+Finish Pix2Pix training epoch 9
+Finish Pix2Pix training epoch 10
+Finish Pix2Pix training epoch 11
+Finish Pix2Pix training epoch 12
+Finish Pix2Pix training epoch 13
+Finish Pix2Pix training epoch 14
+Finish Pix2Pix training epoch 15
+Finish Pix2Pix training epoch 16
+Finish Pix2Pix training epoch 17
+Finish Pix2Pix training epoch 18
+Finish Pix2Pix training epoch 19
+Finish Pix2Pix training epoch 20
+Finish Pix2Pix training epoch 21
+Finish Pix2Pix training epoch 22
+Finish Pix2Pix training epoch 23
+Finish Pix2Pix training epoch 24
+Finish Pix2Pix training epoch 25
+Finish Pix2Pix training epoch 26
+Finish Pix2Pix training epoch 27
+Finish Pix2Pix training epoch 28
+Finish Pix2Pix training epoch 29
+Finish Pix2Pix training epoch 30
+Finish Pix2Pix training epoch 31
+Finish Pix2Pix training epoch 32
+Finish Pix2Pix training epoch 33
+Finish Pix2Pix training epoch 34
+Finish Pix2Pix training epoch 35
+Finish Pix2Pix training epoch 36
+Finish Pix2Pix training epoch 37
+Finish Pix2Pix training epoch 38
+Finish Pix2Pix training epoch 39
+Finish Pix2Pix training epoch 40
+Finish Pix2Pix training epoch 41
+Finish Pix2Pix training epoch 42
+Finish Pix2Pix training epoch 43
+Finish Pix2Pix training epoch 44
+Finish Pix2Pix training epoch 45
+Finish Pix2Pix training epoch 46
+Finish Pix2Pix training epoch 47
+Finish Pix2Pix training epoch 48
+Finish Pix2Pix training epoch 49
+Finish Pix2Pix training epoch 50
+Finish Pix2Pix training epoch 51
+Finish Pix2Pix training epoch 52
+Finish Pix2Pix training epoch 53
+Finish Pix2Pix training epoch 54
+Finish Pix2Pix training epoch 55
+Finish Pix2Pix training epoch 56
+Finish Pix2Pix training epoch 57
+Finish Pix2Pix training epoch 58
+Finish Pix2Pix training epoch 59
+Finish Pix2Pix training epoch 60
+Finish Pix2Pix training epoch 61
+Finish Pix2Pix training epoch 62
+Finish Pix2Pix training epoch 63
+Finish Pix2Pix training epoch 64
+Finish Pix2Pix training epoch 65
+Finish Pix2Pix training epoch 66
+Finish Pix2Pix training epoch 67
+Finish Pix2Pix training epoch 68
+Finish Pix2Pix training epoch 69
+Finish Pix2Pix training epoch 70
+Finish Pix2Pix training epoch 71
+Finish Pix2Pix training epoch 72
+Finish Pix2Pix training epoch 73
+Finish Pix2Pix training epoch 74
+Finish Pix2Pix training epoch 75
+Finish Pix2Pix training epoch 76
+Finish Pix2Pix training epoch 77
+Finish Pix2Pix training epoch 78
+Finish Pix2Pix training epoch 79
+Finish Pix2Pix training epoch 80
+Finish Pix2Pix training epoch 81
+Finish Pix2Pix training epoch 82
+Finish Pix2Pix training epoch 83
+Finish Pix2Pix training epoch 84
+Finish Pix2Pix training epoch 85
+Finish Pix2Pix training epoch 86
+Finish Pix2Pix training epoch 87
+Finish Pix2Pix training epoch 88
+Finish Pix2Pix training epoch 89
+Finish Pix2Pix training epoch 90
+Finish Pix2Pix training epoch 91
+Finish Pix2Pix training epoch 92
+Finish Pix2Pix training epoch 93
+Finish Pix2Pix training epoch 94
+Finish Pix2Pix training epoch 95
+Finish Pix2Pix training epoch 96
+Finish Pix2Pix training epoch 97
+Finish Pix2Pix training epoch 98
+Finish Pix2Pix training epoch 99
+Finish Pix2Pix training epoch 100
+Finish Pix2Pix training epoch 101
+Finish Pix2Pix training epoch 102
+Finish Pix2Pix training epoch 103
+Finish Pix2Pix training epoch 104
+Finish Pix2Pix training epoch 105
+Finish Pix2Pix training epoch 106
+Finish Pix2Pix training epoch 107
+Finish Pix2Pix training epoch 108
+Finish Pix2Pix training epoch 109
+Finish Pix2Pix training epoch 110
+Finish Pix2Pix training epoch 111
+Finish Pix2Pix training epoch 112
+Finish Pix2Pix training epoch 113
+Finish Pix2Pix training epoch 114
+Finish Pix2Pix training epoch 115
+Finish Pix2Pix training epoch 116
+Finish Pix2Pix training epoch 117
+Finish Pix2Pix training epoch 118
+Finish Pix2Pix training epoch 119
+Finish Pix2Pix training epoch 120
+Finish Pix2Pix training epoch 121
+Finish Pix2Pix training epoch 122
+Finish Pix2Pix training epoch 123
+Finish Pix2Pix training epoch 124
+Finish Pix2Pix training epoch 125
+Finish Pix2Pix training epoch 126
+Finish Pix2Pix training epoch 127
+Finish Pix2Pix training epoch 128
+Finish Pix2Pix training epoch 129
+Finish Pix2Pix training epoch 130
+Finish Pix2Pix training epoch 131
+Finish Pix2Pix training epoch 132
+Finish Pix2Pix training epoch 133
+Finish Pix2Pix training epoch 134
+Finish Pix2Pix training epoch 135
+Finish Pix2Pix training epoch 136
+Finish Pix2Pix training epoch 137
+Finish Pix2Pix training epoch 138
+Finish Pix2Pix training epoch 139
+Finish Pix2Pix training epoch 140
+Finish Pix2Pix training epoch 141
+Finish Pix2Pix training epoch 142
+Finish Pix2Pix training epoch 143
+Finish Pix2Pix training epoch 144
+Finish Pix2Pix training epoch 145
+Finish Pix2Pix training epoch 146
+Finish Pix2Pix training epoch 147
+Finish Pix2Pix training epoch 148
+Finish Pix2Pix training epoch 149
+Finish Pix2Pix training epoch 150
+Finish Pix2Pix training epoch 151
+Finish Pix2Pix training epoch 152
+Finish Pix2Pix training epoch 153
+Finish Pix2Pix training epoch 154
+Finish Pix2Pix training epoch 155
+Finish Pix2Pix training epoch 156
+Finish Pix2Pix training epoch 157
+Finish Pix2Pix training epoch 158
+Finish Pix2Pix training epoch 159
+Finish Pix2Pix training epoch 160
+Finish Pix2Pix training epoch 161
+Finish Pix2Pix training epoch 162
+Finish Pix2Pix training epoch 163
+Finish Pix2Pix training epoch 164
+Finish Pix2Pix training epoch 165
+Finish Pix2Pix training epoch 166
+Finish Pix2Pix training epoch 167
+Finish Pix2Pix training epoch 168
+Finish Pix2Pix training epoch 169
+Finish Pix2Pix training epoch 170
+Finish Pix2Pix training epoch 171
+Finish Pix2Pix training epoch 172
+Finish Pix2Pix training epoch 173
+Finish Pix2Pix training epoch 174
+Finish Pix2Pix training epoch 175
+Finish Pix2Pix training epoch 176
+Finish Pix2Pix training epoch 177
+Finish Pix2Pix training epoch 178
+Finish Pix2Pix training epoch 179
+Finish Pix2Pix training epoch 180
+Finish Pix2Pix training epoch 181
+Finish Pix2Pix training epoch 182
+Finish Pix2Pix training epoch 183
+Finish Pix2Pix training epoch 184
+Finish Pix2Pix training epoch 185
+Finish Pix2Pix training epoch 186
+Finish Pix2Pix training epoch 187
+Finish Pix2Pix training epoch 188
+Finish Pix2Pix training epoch 189
+Finish Pix2Pix training epoch 190
+Finish Pix2Pix training epoch 191
+Finish Pix2Pix training epoch 192
+Finish Pix2Pix training epoch 193
+Finish Pix2Pix training epoch 194
+Finish Pix2Pix training epoch 195
+Finish Pix2Pix training epoch 196
+Finish Pix2Pix training epoch 197
+Finish Pix2Pix training epoch 198
+Finish Pix2Pix training epoch 199
+Finish Pix2Pix training epoch 200
+Finish Pix2Pix training epoch 201
+Finish Pix2Pix training epoch 202
+Finish Pix2Pix training epoch 203
+Finish Pix2Pix training epoch 204
+Finish Pix2Pix training epoch 205
+Finish Pix2Pix training epoch 206
+Finish Pix2Pix training epoch 207
+Finish Pix2Pix training epoch 208
+Finish Pix2Pix training epoch 209
+Finish Pix2Pix training epoch 210
+Finish Pix2Pix training epoch 211
+Finish Pix2Pix training epoch 212
+Finish Pix2Pix training epoch 213
+Finish Pix2Pix training epoch 214
+Finish Pix2Pix training epoch 215
+Finish Pix2Pix training epoch 216
+Finish Pix2Pix training epoch 217
+Finish Pix2Pix training epoch 218
+Finish Pix2Pix training epoch 219
+Finish Pix2Pix training epoch 220
+Finish Pix2Pix training epoch 221
+Finish Pix2Pix training epoch 222
+Finish Pix2Pix training epoch 223
+Finish Pix2Pix training epoch 224
+Finish Pix2Pix training epoch 225
+Finish Pix2Pix training epoch 226
+Finish Pix2Pix training epoch 227
+Finish Pix2Pix training epoch 228
+Finish Pix2Pix training epoch 229
+Finish Pix2Pix training epoch 230
+Finish Pix2Pix training epoch 231
+Finish Pix2Pix training epoch 232
+Finish Pix2Pix training epoch 233
+Finish Pix2Pix training epoch 234
+Finish Pix2Pix training epoch 235
+Finish Pix2Pix training epoch 236
+Finish Pix2Pix training epoch 237
+Finish Pix2Pix training epoch 238
+Finish Pix2Pix training epoch 239
+Finish Pix2Pix training epoch 240
+Finish Pix2Pix training epoch 241
+Finish Pix2Pix training epoch 242
+Finish Pix2Pix training epoch 243
+Finish Pix2Pix training epoch 244
+Finish Pix2Pix training epoch 245
+Finish Pix2Pix training epoch 246
+Finish Pix2Pix training epoch 247
+Finish Pix2Pix training epoch 248
+Finish Pix2Pix training epoch 249
+Finish Pix2Pix training epoch 250
+Finish Pix2Pix training epoch 251
+Finish Pix2Pix training epoch 252
+Finish Pix2Pix training epoch 253
+Finish Pix2Pix training epoch 254
+Finish Pix2Pix training epoch 255
+Finish Pix2Pix training epoch 256
+Finish Pix2Pix training epoch 257
+Finish Pix2Pix training epoch 258
+Finish Pix2Pix training epoch 259
+Finish Pix2Pix training epoch 260
+Finish Pix2Pix training epoch 261
+Finish Pix2Pix training epoch 262
+Finish Pix2Pix training epoch 263
+Finish Pix2Pix training epoch 264
+Finish Pix2Pix training epoch 265
+Finish Pix2Pix training epoch 266
+Finish Pix2Pix training epoch 267
+Finish Pix2Pix training epoch 268
+Finish Pix2Pix training epoch 269
+Finish Pix2Pix training epoch 270
+Finish Pix2Pix training epoch 271
+Finish Pix2Pix training epoch 272
+Finish Pix2Pix training epoch 273
+Finish Pix2Pix training epoch 274
+Finish Pix2Pix training epoch 275
+Finish Pix2Pix training epoch 276
+Finish Pix2Pix training epoch 277
+Finish Pix2Pix training epoch 278
+Finish Pix2Pix training epoch 279
+Finish Pix2Pix training epoch 280
+Finish Pix2Pix training epoch 281
+Finish Pix2Pix training epoch 282
+Finish Pix2Pix training epoch 283
+Finish Pix2Pix training epoch 284
+Finish Pix2Pix training epoch 285
+Finish Pix2Pix training epoch 286
+Finish Pix2Pix training epoch 287
+Finish Pix2Pix training epoch 288
+Finish Pix2Pix training epoch 289
+Finish Pix2Pix training epoch 290
+Finish Pix2Pix training epoch 291
+Finish Pix2Pix training epoch 292
+Finish Pix2Pix training epoch 293
+Finish Pix2Pix training epoch 294
+Finish Pix2Pix training epoch 295
+Finish Pix2Pix training epoch 296
+Finish Pix2Pix training epoch 297
+Finish Pix2Pix training epoch 298
+Finish Pix2Pix training epoch 299
+Finish Pix2Pix training epoch 300
+Finish Pix2Pix training epoch 301
+Finish Pix2Pix training epoch 302
+Finish Pix2Pix training epoch 303
+Finish Pix2Pix training epoch 304
+Finish Pix2Pix training epoch 305
+Finish Pix2Pix training epoch 306
+Finish Pix2Pix training epoch 307
+Finish Pix2Pix training epoch 308
+Finish Pix2Pix training epoch 309
+Finish Pix2Pix training epoch 310
+Finish Pix2Pix training epoch 311
+Finish Pix2Pix training epoch 312
+Finish Pix2Pix training epoch 313
+Finish Pix2Pix training epoch 314
+Finish Pix2Pix training epoch 315
+Finish Pix2Pix training epoch 316
+Finish Pix2Pix training epoch 317
+Finish Pix2Pix training epoch 318
+Finish Pix2Pix training epoch 319
+Finish Pix2Pix training epoch 320
+Finish Pix2Pix training epoch 321
+Finish Pix2Pix training epoch 322
+Finish Pix2Pix training epoch 323
+Finish Pix2Pix training epoch 324
+Finish Pix2Pix training epoch 325
+Finish Pix2Pix training epoch 326
+Finish Pix2Pix training epoch 327
+Finish Pix2Pix training epoch 328
+Finish Pix2Pix training epoch 329
+Finish Pix2Pix training epoch 330
+Finish Pix2Pix training epoch 331
+Finish Pix2Pix training epoch 332
+Finish Pix2Pix training epoch 333
+Finish Pix2Pix training epoch 334
+Finish Pix2Pix training epoch 335
+Finish Pix2Pix training epoch 336
+Finish Pix2Pix training epoch 337
+Finish Pix2Pix training epoch 338
+Finish Pix2Pix training epoch 339
+Finish Pix2Pix training epoch 340
+Finish Pix2Pix training epoch 341
+Finish Pix2Pix training epoch 342
+Finish Pix2Pix training epoch 343
+Finish Pix2Pix training epoch 344
+Finish Pix2Pix training epoch 345
+Finish Pix2Pix training epoch 346
+Finish Pix2Pix training epoch 347
+Finish Pix2Pix training epoch 348
+Finish Pix2Pix training epoch 349
+Finish Pix2Pix training epoch 350
+Finish Pix2Pix training epoch 351
+Finish Pix2Pix training epoch 352
+Finish Pix2Pix training epoch 353
+Finish Pix2Pix training epoch 354
+Finish Pix2Pix training epoch 355
+Finish Pix2Pix training epoch 356
+Finish Pix2Pix training epoch 357
+Finish Pix2Pix training epoch 358
+Finish Pix2Pix training epoch 359
+Finish Pix2Pix training epoch 360
+Finish Pix2Pix training epoch 361
+Finish Pix2Pix training epoch 362
+Finish Pix2Pix training epoch 363
+Finish Pix2Pix training epoch 364
+Finish Pix2Pix training epoch 365
+Finish Pix2Pix training epoch 366
+Finish Pix2Pix training epoch 367
+Finish Pix2Pix training epoch 368
+Finish Pix2Pix training epoch 369
+Finish Pix2Pix training epoch 370
+Finish Pix2Pix training epoch 371
+Finish Pix2Pix training epoch 372
+Finish Pix2Pix training epoch 373
+Finish Pix2Pix training epoch 374
+Finish Pix2Pix training epoch 375
+Finish Pix2Pix training epoch 376
+Finish Pix2Pix training epoch 377
+Finish Pix2Pix training epoch 378
+Finish Pix2Pix training epoch 379
+Finish Pix2Pix training epoch 380
+Finish Pix2Pix training epoch 381
+Finish Pix2Pix training epoch 382
+Finish Pix2Pix training epoch 383
+Finish Pix2Pix training epoch 384
+Finish Pix2Pix training epoch 385
+Finish Pix2Pix training epoch 386
+Finish Pix2Pix training epoch 387
+Finish Pix2Pix training epoch 388
+Finish Pix2Pix training epoch 389
+Finish Pix2Pix training epoch 390
+Finish Pix2Pix training epoch 391
+Finish Pix2Pix training epoch 392
+Finish Pix2Pix training epoch 393
+Finish Pix2Pix training epoch 394
+Finish Pix2Pix training epoch 395
+Finish Pix2Pix training epoch 396
+Finish Pix2Pix training epoch 397
+Finish Pix2Pix training epoch 398
+Finish Pix2Pix training epoch 399
+Finish Pix2Pix training epoch 400
+Finish Pix2Pix training epoch 401
+Finish Pix2Pix training epoch 402
+Finish Pix2Pix training epoch 403
+Finish Pix2Pix training epoch 404
+Finish Pix2Pix training epoch 405
+Finish Pix2Pix training epoch 406
+Finish Pix2Pix training epoch 407
+Finish Pix2Pix training epoch 408
+Finish Pix2Pix training epoch 409
+Finish Pix2Pix training epoch 410
+Finish Pix2Pix training epoch 411
+Finish Pix2Pix training epoch 412
+Finish Pix2Pix training epoch 413
+Finish Pix2Pix training epoch 414
+Finish Pix2Pix training epoch 415
+Finish Pix2Pix training epoch 416
+Finish Pix2Pix training epoch 417
+Finish Pix2Pix training epoch 418
+Finish Pix2Pix training epoch 419
+Finish Pix2Pix training epoch 420
+Finish Pix2Pix training epoch 421
+Finish Pix2Pix training epoch 422
+Finish Pix2Pix training epoch 423
+Finish Pix2Pix training epoch 424
+Finish Pix2Pix training epoch 425
+Finish Pix2Pix training epoch 426
+Finish Pix2Pix training epoch 427
+Finish Pix2Pix training epoch 428
+Finish Pix2Pix training epoch 429
+Finish Pix2Pix training epoch 430
+Finish Pix2Pix training epoch 431
+Finish Pix2Pix training epoch 432
+Finish Pix2Pix training epoch 433
+Finish Pix2Pix training epoch 434
+Finish Pix2Pix training epoch 435
+Finish Pix2Pix training epoch 436
+Finish Pix2Pix training epoch 437
+Finish Pix2Pix training epoch 438
+Finish Pix2Pix training epoch 439
+Finish Pix2Pix training epoch 440
+Finish Pix2Pix training epoch 441
+Finish Pix2Pix training epoch 442
+Finish Pix2Pix training epoch 443
+Finish Pix2Pix training epoch 444
+Finish Pix2Pix training epoch 445
+Finish Pix2Pix training epoch 446
+Finish Pix2Pix training epoch 447
+Finish Pix2Pix training epoch 448
+Finish Pix2Pix training epoch 449
+Finish Pix2Pix training epoch 450
+Finish Pix2Pix training epoch 451
+Finish Pix2Pix training epoch 452
+Finish Pix2Pix training epoch 453
+Finish Pix2Pix training epoch 454
+Finish Pix2Pix training epoch 455
+Finish Pix2Pix training epoch 456
+Finish Pix2Pix training epoch 457
+Finish Pix2Pix training epoch 458
+Finish Pix2Pix training epoch 459
+Finish Pix2Pix training epoch 460
+Finish Pix2Pix training epoch 461
+Finish Pix2Pix training epoch 462
+Finish Pix2Pix training epoch 463
+Finish Pix2Pix training epoch 464
+Finish Pix2Pix training epoch 465
+Finish Pix2Pix training epoch 466
+Finish Pix2Pix training epoch 467
+Finish Pix2Pix training epoch 468
+Finish Pix2Pix training epoch 469
+Finish Pix2Pix training epoch 470
+Finish Pix2Pix training epoch 471
+Finish Pix2Pix training epoch 472
+Finish Pix2Pix training epoch 473
+Finish Pix2Pix training epoch 474
+Finish Pix2Pix training epoch 475
+Finish Pix2Pix training epoch 476
+Finish Pix2Pix training epoch 477
+Finish Pix2Pix training epoch 478
+Finish Pix2Pix training epoch 479
+Finish Pix2Pix training epoch 480
+Finish Pix2Pix training epoch 481
+Finish Pix2Pix training epoch 482
+Finish Pix2Pix training epoch 483
+Finish Pix2Pix training epoch 484
+Finish Pix2Pix training epoch 485
+Finish Pix2Pix training epoch 486
+Finish Pix2Pix training epoch 487
+Finish Pix2Pix training epoch 488
+Finish Pix2Pix training epoch 489
+Finish Pix2Pix training epoch 490
+Finish Pix2Pix training epoch 491
+Finish Pix2Pix training epoch 492
+Finish Pix2Pix training epoch 493
+Finish Pix2Pix training epoch 494
+Finish Pix2Pix training epoch 495
+Finish Pix2Pix training epoch 496
+Finish Pix2Pix training epoch 497
+Finish Pix2Pix training epoch 498
+Finish Pix2Pix training epoch 499
+finish checkpoint for policy [{0: {'op': 'boxFilter', 'magnitude': 4}}, {0: {'op': 'NormalAnything', 'magnitude': 8}}, {0: {'op': 'ImageDemoireing', 'magnitude': 0}}]
+DataPair_0
+DataPair_1
+DataPair_2
+DataPair_3
+DataPair_4
+DataPair_5
+DataPair_6
+DataPair_7
+DataPair_8
+DataPair_9
+DataPair_10
+DataPair_11
+DataPair_12
+DataPair_13
+DataPair_14
+DataPair_15
+DataPair_16
+DataPair_17
+DataPair_18
+DataPair_19
+DataPair_20
+DataPair_21
+DataPair_22
+DataPair_23
+DataPair_24
+DataPair_25
+DataPair_26
+DataPair_27
+DataPair_28
+DataPair_29
+DataPair_30
+DataPair_31
+DataPair_32
+DataPair_33
+DataPair_34
+DataPair_35
+DataPair_36
+DataPair_37
+DataPair_38
+DataPair_39
+DataPair_40
+DataPair_41
+DataPair_42
+DataPair_43
+DataPair_44
+DataPair_45
+DataPair_46
+DataPair_47
+DataPair_48
+DataPair_49
+DataPair_50
+DataPair_51
+DataPair_52
+DataPair_53
+DataPair_54
+DataPair_55
+DataPair_56
+DataPair_57
+DataPair_58
+DataPair_59
+DataPair_60
+DataPair_61
+DataPair_62
+DataPair_63
+DataPair_64
+DataPair_65
+DataPair_66
+DataPair_67
+DataPair_68
+DataPair_69
+DataPair_70
+DataPair_71
+DataPair_72
+DataPair_73
+DataPair_74
+DataPair_75
+DataPair_76
+DataPair_77
+DataPair_78
+DataPair_79
+DataPair_80
+DataPair_81
+DataPair_82
+DataPair_83
+DataPair_84
+DataPair_85
+DataPair_86
+DataPair_87
+DataPair_88
+DataPair_89
+DataPair_90
+DataPair_91
+DataPair_92
+DataPair_93
+DataPair_94
+DataPair_95
+DataPair_96
+DataPair_97
+DataPair_98
+DataPair_99
+DataPair_100
+DataPair_101
+DataPair_102
+DataPair_103
+DataPair_104
+DataPair_105
+DataPair_106
+DataPair_107
+DataPair_108
+DataPair_109
+DataPair_110
+DataPair_111
+DataPair_112
+DataPair_113
+DataPair_114
+DataPair_115
+DataPair_116
+DataPair_117
+DataPair_118
+DataPair_119
+DataPair_120
+DataPair_121
+DataPair_122
+DataPair_123
+DataPair_124
+DataPair_125
+DataPair_126
+DataPair_127
+DataPair_128
+DataPair_129
+DataPair_130
+DataPair_131
+DataPair_132
+DataPair_133
+DataPair_134
+DataPair_135
+DataPair_136
+DataPair_137
+DataPair_138
+DataPair_139
+DataPair_140
+DataPair_141
+DataPair_142
+DataPair_143
+DataPair_144
+DataPair_145
+DataPair_146
+DataPair_147
+DataPair_148
+DataPair_149
+DataPair_150
+DataPair_151
+DataPair_152
+DataPair_153
+DataPair_154
+DataPair_155
+DataPair_156
+DataPair_157
+DataPair_158
+DataPair_159
+DataPair_160
+DataPair_161
+DataPair_162
+DataPair_163
+DataPair_164
+DataPair_165
+DataPair_166
+DataPair_167
+DataPair_168
+DataPair_169
+DataPair_170
+DataPair_171
+DataPair_172
+DataPair_173
+DataPair_174
+DataPair_175
+DataPair_176
+DataPair_177
+DataPair_178
+DataPair_179
+DataPair_180
+DataPair_181
+DataPair_182
+DataPair_183
+DataPair_184
+DataPair_185
+DataPair_186
+DataPair_187
+DataPair_188
+DataPair_189
+DataPair_190
+DataPair_191
+DataPair_192
+DataPair_193
+DataPair_194
+DataPair_195
+DataPair_196
+DataPair_197
+DataPair_198
+DataPair_199
+DataPair_200
+DataPair_201
+DataPair_202
+DataPair_203
+DataPair_204
+DataPair_205
+DataPair_206
+DataPair_207
+DataPair_208
+DataPair_209
+DataPair_210
+DataPair_211
+DataPair_212
+DataPair_213
+DataPair_214
+DataPair_215
+DataPair_216
+DataPair_217
+DataPair_218
+DataPair_219
+DataPair_220
+DataPair_221
+DataPair_222
+DataPair_223
+DataPair_224
+DataPair_225
+DataPair_226
+DataPair_227
+DataPair_228
+DataPair_229
+DataPair_230
+DataPair_231
+DataPair_232
+DataPair_233
+DataPair_234
+DataPair_235
+DataPair_236
+DataPair_237
+DataPair_238
+DataPair_239
+DataPair_240
+DataPair_241
+DataPair_242
+DataPair_243
+DataPair_244
+DataPair_245
+DataPair_246
+DataPair_247
+DataPair_248
+DataPair_249
+initialize network with normal
+initialize network with normal
+---------- Networks initialized -------------
+[Network G] Total number of parameters : 11.383 M
+[Network D] Total number of parameters : 2.769 M
+-----------------------------------------------
+Finish Pix2Pix training epoch 0
+Finish Pix2Pix training epoch 1
+Finish Pix2Pix training epoch 2
+Finish Pix2Pix training epoch 3
+Finish Pix2Pix training epoch 4
+Finish Pix2Pix training epoch 5
+Finish Pix2Pix training epoch 6
+Finish Pix2Pix training epoch 7
+Finish Pix2Pix training epoch 8
+Finish Pix2Pix training epoch 9
+Finish Pix2Pix training epoch 10
+Finish Pix2Pix training epoch 11
+Finish Pix2Pix training epoch 12
+Finish Pix2Pix training epoch 13
+Finish Pix2Pix training epoch 14
+Finish Pix2Pix training epoch 15
+Finish Pix2Pix training epoch 16
+Finish Pix2Pix training epoch 17
+Finish Pix2Pix training epoch 18
+Finish Pix2Pix training epoch 19
+Finish Pix2Pix training epoch 20
+Finish Pix2Pix training epoch 21
+Finish Pix2Pix training epoch 22
+Finish Pix2Pix training epoch 23
+Finish Pix2Pix training epoch 24
+Finish Pix2Pix training epoch 25
+Finish Pix2Pix training epoch 26
+Finish Pix2Pix training epoch 27
+Finish Pix2Pix training epoch 28
+Finish Pix2Pix training epoch 29
+Finish Pix2Pix training epoch 30
+Finish Pix2Pix training epoch 31
+Finish Pix2Pix training epoch 32
+Finish Pix2Pix training epoch 33
+Finish Pix2Pix training epoch 34
+Finish Pix2Pix training epoch 35
+Finish Pix2Pix training epoch 36
+Finish Pix2Pix training epoch 37
+Finish Pix2Pix training epoch 38
+Finish Pix2Pix training epoch 39
+Finish Pix2Pix training epoch 40
+Finish Pix2Pix training epoch 41
+Finish Pix2Pix training epoch 42
+Finish Pix2Pix training epoch 43
+Finish Pix2Pix training epoch 44
+Finish Pix2Pix training epoch 45
+Finish Pix2Pix training epoch 46
+Finish Pix2Pix training epoch 47
+Finish Pix2Pix training epoch 48
+Finish Pix2Pix training epoch 49
+Finish Pix2Pix training epoch 50
+Finish Pix2Pix training epoch 51
+Finish Pix2Pix training epoch 52
+Finish Pix2Pix training epoch 53
+Finish Pix2Pix training epoch 54
+Finish Pix2Pix training epoch 55
+Finish Pix2Pix training epoch 56
+Finish Pix2Pix training epoch 57
+Finish Pix2Pix training epoch 58
+Finish Pix2Pix training epoch 59
+Finish Pix2Pix training epoch 60
+Finish Pix2Pix training epoch 61
+Finish Pix2Pix training epoch 62
+Finish Pix2Pix training epoch 63
+Finish Pix2Pix training epoch 64
+Finish Pix2Pix training epoch 65
+Finish Pix2Pix training epoch 66
+Finish Pix2Pix training epoch 67
+Finish Pix2Pix training epoch 68
+Finish Pix2Pix training epoch 69
+Finish Pix2Pix training epoch 70
+Finish Pix2Pix training epoch 71
+Finish Pix2Pix training epoch 72
+Finish Pix2Pix training epoch 73
+Finish Pix2Pix training epoch 74
+Finish Pix2Pix training epoch 75
+Finish Pix2Pix training epoch 76
+Finish Pix2Pix training epoch 77
+Finish Pix2Pix training epoch 78
+Finish Pix2Pix training epoch 79
+Finish Pix2Pix training epoch 80
+Finish Pix2Pix training epoch 81
+Finish Pix2Pix training epoch 82
+Finish Pix2Pix training epoch 83
+Finish Pix2Pix training epoch 84
+Finish Pix2Pix training epoch 85
+Finish Pix2Pix training epoch 86
+Finish Pix2Pix training epoch 87
+Finish Pix2Pix training epoch 88
+Finish Pix2Pix training epoch 89
+Finish Pix2Pix training epoch 90
+Finish Pix2Pix training epoch 91
+Finish Pix2Pix training epoch 92
+Finish Pix2Pix training epoch 93
+Finish Pix2Pix training epoch 94
+Finish Pix2Pix training epoch 95
+Finish Pix2Pix training epoch 96
+Finish Pix2Pix training epoch 97
+Finish Pix2Pix training epoch 98
+Finish Pix2Pix training epoch 99
+Finish Pix2Pix training epoch 100
+Finish Pix2Pix training epoch 101
+Finish Pix2Pix training epoch 102
+Finish Pix2Pix training epoch 103
+Finish Pix2Pix training epoch 104
+Finish Pix2Pix training epoch 105
+Finish Pix2Pix training epoch 106
+Finish Pix2Pix training epoch 107
+Finish Pix2Pix training epoch 108
+Finish Pix2Pix training epoch 109
+Finish Pix2Pix training epoch 110
+Finish Pix2Pix training epoch 111
+Finish Pix2Pix training epoch 112
+Finish Pix2Pix training epoch 113
+Finish Pix2Pix training epoch 114
+Finish Pix2Pix training epoch 115
+Finish Pix2Pix training epoch 116
+Finish Pix2Pix training epoch 117
+Finish Pix2Pix training epoch 118
+Finish Pix2Pix training epoch 119
+Finish Pix2Pix training epoch 120
+Finish Pix2Pix training epoch 121
+Finish Pix2Pix training epoch 122
+Finish Pix2Pix training epoch 123
+Finish Pix2Pix training epoch 124
+Finish Pix2Pix training epoch 125
+Finish Pix2Pix training epoch 126
+Finish Pix2Pix training epoch 127
+Finish Pix2Pix training epoch 128
+Finish Pix2Pix training epoch 129
+Finish Pix2Pix training epoch 130
+Finish Pix2Pix training epoch 131
+Finish Pix2Pix training epoch 132
+Finish Pix2Pix training epoch 133
+Finish Pix2Pix training epoch 134
+Finish Pix2Pix training epoch 135
+Finish Pix2Pix training epoch 136
+Finish Pix2Pix training epoch 137
+Finish Pix2Pix training epoch 138
+Finish Pix2Pix training epoch 139
+Finish Pix2Pix training epoch 140
+Finish Pix2Pix training epoch 141
+Finish Pix2Pix training epoch 142
+Finish Pix2Pix training epoch 143
+Finish Pix2Pix training epoch 144
+Finish Pix2Pix training epoch 145
+Finish Pix2Pix training epoch 146
+Finish Pix2Pix training epoch 147
+Finish Pix2Pix training epoch 148
+Finish Pix2Pix training epoch 149
+Finish Pix2Pix training epoch 150
+Finish Pix2Pix training epoch 151
+Finish Pix2Pix training epoch 152
+Finish Pix2Pix training epoch 153
+Finish Pix2Pix training epoch 154
+Finish Pix2Pix training epoch 155
+Finish Pix2Pix training epoch 156
+Finish Pix2Pix training epoch 157
+Finish Pix2Pix training epoch 158
+Finish Pix2Pix training epoch 159
+Finish Pix2Pix training epoch 160
+Finish Pix2Pix training epoch 161
+Finish Pix2Pix training epoch 162
+Finish Pix2Pix training epoch 163
+Finish Pix2Pix training epoch 164
+Finish Pix2Pix training epoch 165
+Finish Pix2Pix training epoch 166
+Finish Pix2Pix training epoch 167
+Finish Pix2Pix training epoch 168
+Finish Pix2Pix training epoch 169
+Finish Pix2Pix training epoch 170
+Finish Pix2Pix training epoch 171
+Finish Pix2Pix training epoch 172
+Finish Pix2Pix training epoch 173
+Finish Pix2Pix training epoch 174
+Finish Pix2Pix training epoch 175
+Finish Pix2Pix training epoch 176
+Finish Pix2Pix training epoch 177
+Finish Pix2Pix training epoch 178
+Finish Pix2Pix training epoch 179
+Finish Pix2Pix training epoch 180
+Finish Pix2Pix training epoch 181
+Finish Pix2Pix training epoch 182
+Finish Pix2Pix training epoch 183
+Finish Pix2Pix training epoch 184
+Finish Pix2Pix training epoch 185
+Finish Pix2Pix training epoch 186
+Finish Pix2Pix training epoch 187
+Finish Pix2Pix training epoch 188
+Finish Pix2Pix training epoch 189
+Finish Pix2Pix training epoch 190
+Finish Pix2Pix training epoch 191
+Finish Pix2Pix training epoch 192
+Finish Pix2Pix training epoch 193
+Finish Pix2Pix training epoch 194
+Finish Pix2Pix training epoch 195
+Finish Pix2Pix training epoch 196
+Finish Pix2Pix training epoch 197
+Finish Pix2Pix training epoch 198
+Finish Pix2Pix training epoch 199
+Finish Pix2Pix training epoch 200
+Finish Pix2Pix training epoch 201
+Finish Pix2Pix training epoch 202
+Finish Pix2Pix training epoch 203
+Finish Pix2Pix training epoch 204
+Finish Pix2Pix training epoch 205
+Finish Pix2Pix training epoch 206
+Finish Pix2Pix training epoch 207
+Finish Pix2Pix training epoch 208
+Finish Pix2Pix training epoch 209
+Finish Pix2Pix training epoch 210
+Finish Pix2Pix training epoch 211
+Finish Pix2Pix training epoch 212
+Finish Pix2Pix training epoch 213
+Finish Pix2Pix training epoch 214
+Finish Pix2Pix training epoch 215
+Finish Pix2Pix training epoch 216
+Finish Pix2Pix training epoch 217
+Finish Pix2Pix training epoch 218
+Finish Pix2Pix training epoch 219
+Finish Pix2Pix training epoch 220
+Finish Pix2Pix training epoch 221
+Finish Pix2Pix training epoch 222
+Finish Pix2Pix training epoch 223
+Finish Pix2Pix training epoch 224
+Finish Pix2Pix training epoch 225
+Finish Pix2Pix training epoch 226
+Finish Pix2Pix training epoch 227
+Finish Pix2Pix training epoch 228
+Finish Pix2Pix training epoch 229
+Finish Pix2Pix training epoch 230
+Finish Pix2Pix training epoch 231
+Finish Pix2Pix training epoch 232
+Finish Pix2Pix training epoch 233
+Finish Pix2Pix training epoch 234
+Finish Pix2Pix training epoch 235
+Finish Pix2Pix training epoch 236
+Finish Pix2Pix training epoch 237
+Finish Pix2Pix training epoch 238
+Finish Pix2Pix training epoch 239
+Finish Pix2Pix training epoch 240
+Finish Pix2Pix training epoch 241
+Finish Pix2Pix training epoch 242
+Finish Pix2Pix training epoch 243
+Finish Pix2Pix training epoch 244
+Finish Pix2Pix training epoch 245
+Finish Pix2Pix training epoch 246
+Finish Pix2Pix training epoch 247
+Finish Pix2Pix training epoch 248
+Finish Pix2Pix training epoch 249
+Finish Pix2Pix training epoch 250
+Finish Pix2Pix training epoch 251
+Finish Pix2Pix training epoch 252
+Finish Pix2Pix training epoch 253
+Finish Pix2Pix training epoch 254
+Finish Pix2Pix training epoch 255
+Finish Pix2Pix training epoch 256
+Finish Pix2Pix training epoch 257
+Finish Pix2Pix training epoch 258
+Finish Pix2Pix training epoch 259
+Finish Pix2Pix training epoch 260
+Finish Pix2Pix training epoch 261
+Finish Pix2Pix training epoch 262
+Finish Pix2Pix training epoch 263
+Finish Pix2Pix training epoch 264
+Finish Pix2Pix training epoch 265
+Finish Pix2Pix training epoch 266
+Finish Pix2Pix training epoch 267
+Finish Pix2Pix training epoch 268
+Finish Pix2Pix training epoch 269
+Finish Pix2Pix training epoch 270
+Finish Pix2Pix training epoch 271
+Finish Pix2Pix training epoch 272
+Finish Pix2Pix training epoch 273
+Finish Pix2Pix training epoch 274
+Finish Pix2Pix training epoch 275
+Finish Pix2Pix training epoch 276
+Finish Pix2Pix training epoch 277
+Finish Pix2Pix training epoch 278
+Finish Pix2Pix training epoch 279
+Finish Pix2Pix training epoch 280
+Finish Pix2Pix training epoch 281
+Finish Pix2Pix training epoch 282
+Finish Pix2Pix training epoch 283
+Finish Pix2Pix training epoch 284
+Finish Pix2Pix training epoch 285
+Finish Pix2Pix training epoch 286
+Finish Pix2Pix training epoch 287
+Finish Pix2Pix training epoch 288
+Finish Pix2Pix training epoch 289
+Finish Pix2Pix training epoch 290
+Finish Pix2Pix training epoch 291
+Finish Pix2Pix training epoch 292
+Finish Pix2Pix training epoch 293
+Finish Pix2Pix training epoch 294
+Finish Pix2Pix training epoch 295
+Finish Pix2Pix training epoch 296
+Finish Pix2Pix training epoch 297
+Finish Pix2Pix training epoch 298
+Finish Pix2Pix training epoch 299
+Finish Pix2Pix training epoch 300
+Finish Pix2Pix training epoch 301
+Finish Pix2Pix training epoch 302
+Finish Pix2Pix training epoch 303
+Finish Pix2Pix training epoch 304
+Finish Pix2Pix training epoch 305
+Finish Pix2Pix training epoch 306
+Finish Pix2Pix training epoch 307
+Finish Pix2Pix training epoch 308
+Finish Pix2Pix training epoch 309
+Finish Pix2Pix training epoch 310
+Finish Pix2Pix training epoch 311
+Finish Pix2Pix training epoch 312
+Finish Pix2Pix training epoch 313
+Finish Pix2Pix training epoch 314
+Finish Pix2Pix training epoch 315
+Finish Pix2Pix training epoch 316
+Finish Pix2Pix training epoch 317
+Finish Pix2Pix training epoch 318
+Finish Pix2Pix training epoch 319
+Finish Pix2Pix training epoch 320
+Finish Pix2Pix training epoch 321
+Finish Pix2Pix training epoch 322
+Finish Pix2Pix training epoch 323
+Finish Pix2Pix training epoch 324
+Finish Pix2Pix training epoch 325
+Finish Pix2Pix training epoch 326
+Finish Pix2Pix training epoch 327
+Finish Pix2Pix training epoch 328
+Finish Pix2Pix training epoch 329
+Finish Pix2Pix training epoch 330
+Finish Pix2Pix training epoch 331
+Finish Pix2Pix training epoch 332
+Finish Pix2Pix training epoch 333
+Finish Pix2Pix training epoch 334
+Finish Pix2Pix training epoch 335
+Finish Pix2Pix training epoch 336
+Finish Pix2Pix training epoch 337
+Finish Pix2Pix training epoch 338
+Finish Pix2Pix training epoch 339
+Finish Pix2Pix training epoch 340
+Finish Pix2Pix training epoch 341
+Finish Pix2Pix training epoch 342
+Finish Pix2Pix training epoch 343
+Finish Pix2Pix training epoch 344
+Finish Pix2Pix training epoch 345
+Finish Pix2Pix training epoch 346
+Finish Pix2Pix training epoch 347
+Finish Pix2Pix training epoch 348
+Finish Pix2Pix training epoch 349
+Finish Pix2Pix training epoch 350
+Finish Pix2Pix training epoch 351
+Finish Pix2Pix training epoch 352
+Finish Pix2Pix training epoch 353
+Finish Pix2Pix training epoch 354
+Finish Pix2Pix training epoch 355
+Finish Pix2Pix training epoch 356
+Finish Pix2Pix training epoch 357
+Finish Pix2Pix training epoch 358
+Finish Pix2Pix training epoch 359
+Finish Pix2Pix training epoch 360
+Finish Pix2Pix training epoch 361
+Finish Pix2Pix training epoch 362
+Finish Pix2Pix training epoch 363
+Finish Pix2Pix training epoch 364
+Finish Pix2Pix training epoch 365
+Finish Pix2Pix training epoch 366
+Finish Pix2Pix training epoch 367
+Finish Pix2Pix training epoch 368
+Finish Pix2Pix training epoch 369
+Finish Pix2Pix training epoch 370
+Finish Pix2Pix training epoch 371
+Finish Pix2Pix training epoch 372
+Finish Pix2Pix training epoch 373
+Finish Pix2Pix training epoch 374
+Finish Pix2Pix training epoch 375
+Finish Pix2Pix training epoch 376
+Finish Pix2Pix training epoch 377
+Finish Pix2Pix training epoch 378
+Finish Pix2Pix training epoch 379
+Finish Pix2Pix training epoch 380
+Finish Pix2Pix training epoch 381
+Finish Pix2Pix training epoch 382
+Finish Pix2Pix training epoch 383
+Finish Pix2Pix training epoch 384
+Finish Pix2Pix training epoch 385
+Finish Pix2Pix training epoch 386
+Finish Pix2Pix training epoch 387
+Finish Pix2Pix training epoch 388
+Finish Pix2Pix training epoch 389
+Finish Pix2Pix training epoch 390
+Finish Pix2Pix training epoch 391
+Finish Pix2Pix training epoch 392
+Finish Pix2Pix training epoch 393
+Finish Pix2Pix training epoch 394
+Finish Pix2Pix training epoch 395
+Finish Pix2Pix training epoch 396
+Finish Pix2Pix training epoch 397
+Finish Pix2Pix training epoch 398
+Finish Pix2Pix training epoch 399
+Finish Pix2Pix training epoch 400
+Finish Pix2Pix training epoch 401
+Finish Pix2Pix training epoch 402
+Finish Pix2Pix training epoch 403
+Finish Pix2Pix training epoch 404
+Finish Pix2Pix training epoch 405
+Finish Pix2Pix training epoch 406
+Finish Pix2Pix training epoch 407
+Finish Pix2Pix training epoch 408
+Finish Pix2Pix training epoch 409
+Finish Pix2Pix training epoch 410
+Finish Pix2Pix training epoch 411
+Finish Pix2Pix training epoch 412
+Finish Pix2Pix training epoch 413
+Finish Pix2Pix training epoch 414
+Finish Pix2Pix training epoch 415
+Finish Pix2Pix training epoch 416
+Finish Pix2Pix training epoch 417
+Finish Pix2Pix training epoch 418
+Finish Pix2Pix training epoch 419
+Finish Pix2Pix training epoch 420
+Finish Pix2Pix training epoch 421
+Finish Pix2Pix training epoch 422
+Finish Pix2Pix training epoch 423
+Finish Pix2Pix training epoch 424
+Finish Pix2Pix training epoch 425
+Finish Pix2Pix training epoch 426
+Finish Pix2Pix training epoch 427
+Finish Pix2Pix training epoch 428
+Finish Pix2Pix training epoch 429
+Finish Pix2Pix training epoch 430
+Finish Pix2Pix training epoch 431
+Finish Pix2Pix training epoch 432
+Finish Pix2Pix training epoch 433
+Finish Pix2Pix training epoch 434
+Finish Pix2Pix training epoch 435
+Finish Pix2Pix training epoch 436
+Finish Pix2Pix training epoch 437
+Finish Pix2Pix training epoch 438
+Finish Pix2Pix training epoch 439
+Finish Pix2Pix training epoch 440
+Finish Pix2Pix training epoch 441
+Finish Pix2Pix training epoch 442
+Finish Pix2Pix training epoch 443
+Finish Pix2Pix training epoch 444
+Finish Pix2Pix training epoch 445
+Finish Pix2Pix training epoch 446
+Finish Pix2Pix training epoch 447
+Finish Pix2Pix training epoch 448
+Finish Pix2Pix training epoch 449
+Finish Pix2Pix training epoch 450
+Finish Pix2Pix training epoch 451
+Finish Pix2Pix training epoch 452
+Finish Pix2Pix training epoch 453
+Finish Pix2Pix training epoch 454
+Finish Pix2Pix training epoch 455
+Finish Pix2Pix training epoch 456
+Finish Pix2Pix training epoch 457
+Finish Pix2Pix training epoch 458
+Finish Pix2Pix training epoch 459
+Finish Pix2Pix training epoch 460
+Finish Pix2Pix training epoch 461
+Finish Pix2Pix training epoch 462
+Finish Pix2Pix training epoch 463
+Finish Pix2Pix training epoch 464
+Finish Pix2Pix training epoch 465
+Finish Pix2Pix training epoch 466
+Finish Pix2Pix training epoch 467
+Finish Pix2Pix training epoch 468
+Finish Pix2Pix training epoch 469
+Finish Pix2Pix training epoch 470
+Finish Pix2Pix training epoch 471
+Finish Pix2Pix training epoch 472
+Finish Pix2Pix training epoch 473
+Finish Pix2Pix training epoch 474
+Finish Pix2Pix training epoch 475
+Finish Pix2Pix training epoch 476
+Finish Pix2Pix training epoch 477
+Finish Pix2Pix training epoch 478
+Finish Pix2Pix training epoch 479
+Finish Pix2Pix training epoch 480
+Finish Pix2Pix training epoch 481
+Finish Pix2Pix training epoch 482
+Finish Pix2Pix training epoch 483
+Finish Pix2Pix training epoch 484
+Finish Pix2Pix training epoch 485
+Finish Pix2Pix training epoch 486
+Finish Pix2Pix training epoch 487
+Finish Pix2Pix training epoch 488
+Finish Pix2Pix training epoch 489
+Finish Pix2Pix training epoch 490
+Finish Pix2Pix training epoch 491
+Finish Pix2Pix training epoch 492
+Finish Pix2Pix training epoch 493
+Finish Pix2Pix training epoch 494
+Finish Pix2Pix training epoch 495
+Finish Pix2Pix training epoch 496
+Finish Pix2Pix training epoch 497
+Finish Pix2Pix training epoch 498
+Finish Pix2Pix training epoch 499
+finish checkpoint for policy [{0: {'op': 'boxFilter', 'magnitude': 4}}, {0: {'op': 'NormalAnything', 'magnitude': 8}}, {0: {'op': 'ImageDemoireing', 'magnitude': 0}}]
